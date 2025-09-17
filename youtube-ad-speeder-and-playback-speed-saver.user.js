@@ -11,7 +11,7 @@
 // @author       Oruc Qafarov (Orr888)
 // @version      1.0.0
 // @license      MIT
-// @contributionURL https://www.youtube.com/@OrrStudio
+// @contributionURL https://github.com/orrstudio/youtube-ad-speeder-and-playback-speed-saver
 // @namespace    https://github.com/orrstudio
 // @homepageURL  https://github.com/orrstudio/youtube-ad-speeder-and-playback-speed-saver
 // @supportURL   https://github.com/orrstudio/youtube-ad-speeder-and-playback-speed-saver/issues
@@ -26,7 +26,7 @@
 (function() {
     'use strict';
 
-    const DEBUG = true;
+    const DEBUG = false; // Set to true for development
     function log(...args) {
         if (DEBUG) console.log('[AdSkipper]', ...args);
     }
