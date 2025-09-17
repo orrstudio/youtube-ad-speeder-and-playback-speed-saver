@@ -1,4 +1,4 @@
-# YouTube Ad Speed and Playback Rate Saver
+# YouTube Ad Speeder & Playback Speed Saver
 
 [![Version](https://img.shields.io/github/v/release/orrstudio/youtube-ad-and-playback-speed-controller)](https://github.com/orrstudio/youtube-ad-and-playback-speed-controller/releases)
 [![License](https://img.shields.io/github/license/orrstudio/youtube-ad-and-playback-speed-controller)](LICENSE)
