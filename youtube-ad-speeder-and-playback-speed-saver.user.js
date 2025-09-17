@@ -1,15 +1,13 @@
 // ==UserScript==
-
-// @name         YouTube Ad Speeder & Playback Speed Saver
+// @name         youtube-ad-speeder-and-playback-speed-saver
+// @name:en      YouTube Ad Speeder & Playback Speed Saver
 // @name:tr      YouTube Reklam Hızlandırıcı ve Oynatma Hızı Hatırlayıcı
 // @name:az      YouTube Reklam Sürətləyicisi və Oynatma Sürətini Yadda Saxlamayan
 // @name:ru      YouTube Ускоритель скорости рекламы и запоминания скорости воспроизведения
-
 // @description  Automatically speeds up YouTube ads, remembers playback speed, and displays current speed
 // @description:tr YouTube reklamlarını otomatik hızlandırır, oynatma hızını hatırlar ve gösterir
 // @description:az YouTube reklamlarını avtomatik sürətləndirir, oxuma sürətini yadda saxlayır və göstərir
 // @description:ru Автоматически ускоряет рекламу на YouTube, запоминает и показывает скорость воспроизведения
-
 // @author       Oruc Qafarov (Orr888)
 // @version      1.0.0
 // @license      MIT
@@ -19,12 +17,10 @@
 // @supportURL   https://github.com/orrstudio/youtube-ad-speeder-and-playback-speed-saver/issues
 // @updateURL    https://update.greasyfork.org/scripts/549837/youtube-ad-speeder-and-playback-speed-saver.user.js
 // @downloadURL  https://update.greasyfork.org/scripts/549837/youtube-ad-speeder-and-playback-speed-saver.user.js
-
 // @match        *://*.youtube.com/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=youtube.com
 // @grant        none
 // @run-at       document-idle
-
 // ==/UserScript==
 
 (function() {
